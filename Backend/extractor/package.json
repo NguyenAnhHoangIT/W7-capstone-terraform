@@ -1,0 +1,12 @@
+{
+  "name": "w7capstone-extractor-service",
+  "version": "1.0.0",
+  "description": "Dedicated microservice triggered by S3 to extract PDF slides text asynchronously and cache inside DynamoDB.",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.500.0",
+    "@aws-sdk/client-s3": "^3.500.0",
+    "@aws-sdk/lib-dynamodb": "^3.500.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
